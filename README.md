@@ -324,3 +324,8 @@ See [ADR 0004](docs/adr/0004-drift-monitoring.md) for the validation and future 
 To try it, replay with an injected fault into a fresh database or new unit ids, e.g.
 `--inject-drift s_11:0.5 --unit-offset 1000`. Units already stored with their real readings
 reject altered values with 409, by design.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The NASA C-MAPSS dataset is not part of
+this repository and remains subject to NASA's own terms.
